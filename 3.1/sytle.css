@@ -1,0 +1,23 @@
+/* Todos os títulos com peso normal */
+h1 {
+    font-weight: normal;
+}
+
+/* Cores dos títulos */
+#red {
+    color: red;
+}
+
+#green {
+    color: green;
+}
+
+#blue {
+    color: blue;
+}
+
+/* Todas as imagens com 200x200 */
+img {
+    width: 200px;
+    height: 200px;
+}
